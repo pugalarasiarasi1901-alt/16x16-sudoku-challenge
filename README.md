@@ -24,4 +24,15 @@ I will practice Sudoku regularly and track my learning progress.
 
 ## Author
 Pugal Arasi
+## Progress Log
 
+### Day 1 – December 6, 2026
+- Puzzle: 16x16 Sudoku
+- Status: Completed
+- Time Taken: 18 minutes 09 seconds
+- Accuracy: 99%
+- Mistakes: 1
+- Score: 163734
+- Win Streak: 5
+
+Achievement: First 16x16 challenge completed!
