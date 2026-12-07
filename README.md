@@ -36,3 +36,14 @@ Pugal Arasi
 - Win Streak: 5
 
 - Achivement -day first 16×16 challenge completed!
+
+### Day 2 – 16×16 Sudoku Progress
+- Date: December 7, 2026
+- Difficulty: 16×16
+- Completion Time: 10:13
+- Accuracy: 100%
+- Mistakes: 0
+- Score: 117,912
+- Ranking: Top 5%
+
+- Achievement -day 2 16×16 challenge completed!
