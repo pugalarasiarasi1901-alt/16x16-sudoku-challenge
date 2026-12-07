@@ -35,4 +35,4 @@ Pugal Arasi
 - Score: 163734
 - Win Streak: 5
 
-Achievement: First 16x16 challenge completed!
+- Achivement -day first 16×16 challenge completed!
